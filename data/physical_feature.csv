@@ -1,0 +1,10 @@
+feature_id,gallery_id,feature_type,label,description,position_x,position_y,width,depth,height
+1,1,bench,Bench 1,Right bench,276,127,72,22,
+2,1,bench,Bench 2,Left bench,144,127,72,22,
+3,1,entrance,Entrance 1,Wall 4 opening on the right,384,0,53,83,
+4,1,entrance,Entrance 2,Wall 4 opening on the left,58,0,53,83,
+5,1,back_door,Back door 1,Wall 2 door nearest Wall 1,466,221,36,55,
+6,1,back_door,Back door 2,Wall 2 door nearest Wall 3,19,221,36,55,
+7,1,window,Wall 3 window,Window on Wall 3 near Wall 4,0,0,,50,
+8,1,inscription,Inscription plaque,Constructing Nature text panel on Wall 4. Bottom edge is 70 in above the floor,111,0,48,,
+9,1,object,Object,Display case on a pedestal near the Wall 4 and Wall 1 corner,461,0,36,36,48

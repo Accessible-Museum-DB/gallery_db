@@ -1,0 +1,7 @@
+zone_id,gallery_id,zone_name,description,sequence_number
+1,1,Zone 1,Wall 1 (W1-A to W1-C),1
+2,1,Zone 2B,Right half of Wall 2 (W2-A to W2-C),2
+3,1,Zone 2A,Left half of Wall 2 (W2-D to W2-F),3
+4,1,Zone 3,Wall 3 (W3-A and W3-B),4
+5,1,Zone 4A,Left half of Wall 4 (W4-A and W4-B) with Entrance 2,5
+6,1,Zone 4B,Right half of Wall 4 (W4-C and W4-D) with Entrance 1,6

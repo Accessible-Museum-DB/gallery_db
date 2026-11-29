@@ -1,0 +1,5 @@
+wall_id,gallery_id,wall_label,height,start_x,start_y,end_x,end_y
+1,1,Wall 1,,521,0,521,276
+2,1,Wall 2,,521,276,0,276
+3,1,Wall 3,,0,276,0,0
+4,1,Wall 4,,0,0,521,0
