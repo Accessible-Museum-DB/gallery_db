@@ -1,17 +1,17 @@
 artwork_id,accession_number,title,artist_id,object_type,medium,creation_date_text,credit_line,image_url,width,height,depth,frame_width,frame_height,wall_id,zone_id,position_along_wall,height_from_floor
-1,1956.086,Landscape,1,painting,Oil on canvas,c. 1843-1860,Gift of Mr. and Mrs. Ellerton M. Jetté,,18.125,24.00,,26.00,35.00,2,2,84.00,44.00
-2,2013.015,Landscape with Fisherman,2,painting,Oil on canvas,c. 1845-1850,The Lunder Collection,,30.00,25.00,,40.00,36.00,2,3,397.00,42.00
-3,2013.024,Hudson Valley from Catskill Clove,3,painting,Oil on canvas,1861,The Lunder Collection,,25.00,30.00,,39.00,42.00,2,3,262.00,38.00
-4,2008.211,Landscape,4,painting,oil on board,1877,Bequest of Johnnie Lockett Thomas,,8.75,5.375,,16.00,12.00,4,5,21.00,53.00
-5,2019.763,Final Study for The Icebergs,5,painting,Oil on canvas laid down on masonite,1860,The Lunder Collection,,18.125,10.00,,24.00,17.00,1,1,54.00,51.00
-6,2016.227,Catskill Mountains Near Shandaken,6,painting,Oil on canvas,c. 1853,Museum purchase from the Jere Abbott Acquisitions Fund,,26.00,18.00,,36.00,24.00,3,4,53.00,45.00
-7,2016.320,Niagara,7,painting,Oil on canvas laid down on panel,ca. 1878,The Lunder Collection,,30.00,41.00,,42.00,53.00,4,5,189.00,29.00
-8,2017.001,Campfire in the Maine Wilderness,5,painting,Oil on canvas,c. 1852-1853,"Gift of Samuel Lehrman and Peter and Paula Lunder, The Lunder Collection",,25.00,17.25,,36.00,24.00,2,3,331.00,48.00
-9,2018.138,Yellowstone Falls,8,painting,Oil on canvas,1891,"Museum purchase from the William A. Oates, Jr. Fund for American Western Art and gift of Marjorie M.",,14.50,21.00,,20.00,26.00,1,1,210.00,45.00
-10,2020.003,Vale of Kashmir,9,painting,Oil on canvas,1870,The Lunder Collection,,49.50,26.00,,60.00,36.00,1,1,114.00,41.00
-11,2020.036,Lake George (Adirondack Mountains),10,painting,Oil on canvas,1858,The Lunder Collection,,36.00,24.00,,37.00,51.00,2,2,140.00,43.00
-12,2024.008,"Drums, Song, and Dance",11,object,"Sterling silver, natural stones",c. 2015,Museum purchase from the William A. Oates Jr. '65 Endowed Fund for the Museum and the A.A. D'Amico,,6.50,6.50,2.00,,,,6,,
-13,2022.037,The Deer-Slayers,12,painting,Oil on canvas,1868,The Lunder Collection,,20.375,24.00,,25.00,32.00,2,2,207.00,43.00
-14,2024.034,Durand’s Homage to the Mohawks,13,painting,Oil on panel,2021,The Lunder Collection,,48.00,24.00,,,,3,4,131.00,48.00
-15,2025.027,Quiet River at Dusk,14,painting,Oil on canvas,c. 1859,Museum purchase from the Jere Abbott Acquisitions Fund,,25.00,15.00,,33.00,24.00,4,6,260.00,29.00
-16,2025.022,Untitled (Summer Reflections),4,painting,Oil on canvas,1893,The Lunder Collection,,20.25,16.25,,33.00,28.00,4,6,322.00,53.00
+1,1956.086,Landscape,1,painting,Oil on canvas,c. 1843-1860,Gift of Mr. and Mrs. Ellerton M. Jetté,images/artworks/1956.086_001_cd.png,18.125,24.00,,26.00,35.00,2,2,84.00,44.00
+2,2013.015,Landscape with Fisherman,2,painting,Oil on canvas,c. 1845-1850,The Lunder Collection,images/artworks/2013.015_001_cd.png,30.00,25.00,,40.00,36.00,2,3,397.00,42.00
+3,2013.024,Hudson Valley from Catskill Clove,3,painting,Oil on canvas,1861,The Lunder Collection,images/artworks/2013.024_001_cd.png,25.00,30.00,,39.00,42.00,2,3,262.00,38.00
+4,2008.211,Landscape,4,painting,oil on board,1877,Bequest of Johnnie Lockett Thomas,images/artworks/2008.211_001_cd.png,8.75,5.375,,16.00,12.00,4,5,21.00,53.00
+5,2019.763,Final Study for The Icebergs,5,painting,Oil on canvas laid down on masonite,1860,The Lunder Collection,images/artworks/2019.763_004_cd.png,18.125,10.00,,24.00,17.00,1,1,54.00,51.00
+6,2016.227,Catskill Mountains Near Shandaken,6,painting,Oil on canvas,c. 1853,Museum purchase from the Jere Abbott Acquisitions Fund,images/artworks/2016.227_001_cd.png,26.00,18.00,,36.00,24.00,3,4,53.00,45.00
+7,2016.320,Niagara,7,painting,Oil on canvas laid down on panel,ca. 1878,The Lunder Collection,images/artworks/2016.320_001_cd.png,30.00,41.00,,42.00,53.00,4,5,189.00,29.00
+8,2017.001,Campfire in the Maine Wilderness,5,painting,Oil on canvas,c. 1852-1853,"Gift of Samuel Lehrman and Peter and Paula Lunder, The Lunder Collection",images/artworks/2017.001_003_cd.png,25.00,17.25,,36.00,24.00,2,3,331.00,48.00
+9,2018.138,Yellowstone Falls,8,painting,Oil on canvas,1891,"Museum purchase from the William A. Oates, Jr. Fund for American Western Art and gift of Marjorie M.",images/artworks/2018.138_001_pm.png,14.50,21.00,,20.00,26.00,1,1,210.00,45.00
+10,2020.003,Vale of Kashmir,9,painting,Oil on canvas,1870,The Lunder Collection,images/artworks/2020.003_004_cd.png,49.50,26.00,,60.00,36.00,1,1,114.00,41.00
+11,2020.036,Lake George (Adirondack Mountains),10,painting,Oil on canvas,1858,The Lunder Collection,images/artworks/2020.036_001_fm.png,36.00,24.00,,37.00,51.00,2,2,140.00,43.00
+12,2024.008,"Drums, Song, and Dance",11,object,"Sterling silver, natural stones",c. 2015,Museum purchase from the William A. Oates Jr. '65 Endowed Fund for the Museum and the A.A. D'Amico,images/artworks/2024.008_002_pm.png,6.50,6.50,2.00,,,,6,,
+13,2022.037,The Deer-Slayers,12,painting,Oil on canvas,1868,The Lunder Collection,images/artworks/2022.037_003_pm.png,20.375,24.00,,25.00,32.00,2,2,207.00,43.00
+14,2024.034,Durand’s Homage to the Mohawks,13,painting,Oil on panel,2021,The Lunder Collection,images/artworks/2024.034_002_pm.png,48.00,24.00,,,,3,4,131.00,48.00
+15,2025.027,Quiet River at Dusk,14,painting,Oil on canvas,c. 1859,Museum purchase from the Jere Abbott Acquisitions Fund,images/artworks/2025.027_003_pm.png,25.00,15.00,,33.00,24.00,4,6,260.00,29.00
+16,2025.022,Untitled (Summer Reflections),4,painting,Oil on canvas,1893,The Lunder Collection,images/artworks/2025.022_003_pm.png,20.25,16.25,,33.00,28.00,4,6,322.00,53.00
