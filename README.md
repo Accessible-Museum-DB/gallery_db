@@ -22,7 +22,3 @@ You should get 16.
     psql -d gallery -f gallery_queries.sql
 
 The create, update and delete steps run in a transaction that rolls back, so your data stays unchanged.
-
-## Open data questions
-
-Still to confirm against the placards: Kensett on W2-B, Campfire on W2-E, Bingham on W2-F, Durand on W3-A and Bannister's Untitled on W4-D. The W2-B size (37 x 51) also looks wrong and needs re-measuring.
