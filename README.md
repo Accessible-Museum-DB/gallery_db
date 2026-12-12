@@ -1,6 +1,6 @@
 # Accessible Museum database
 
-PostgreSQL database for the Accessible Gallery App. All lengths are in inches, measured from the top-left of the floor plan.
+PostgreSQL database for the Accessible Museum DB. All lengths are in inches, measured from the top-left of the floor plan.
 
 ## Setup
 
